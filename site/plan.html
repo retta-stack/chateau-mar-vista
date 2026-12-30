@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan Your Stay · Chateau Mar Vista</title>
+<meta name="claude:search" content="A luxury vacation rental website for a six-bedroom hillside villa above Playa Hermosa, Costa Rica. Visitors browse the house, a photo gallery, local experiences and group stays, and send a booking inquiry. Warm sand and sea tones with elegant serif headings and full-bleed photography, in the style of a boutique estate or villa site.">
+<meta name="description" content="Send an inquiry for Chateau Mar Vista, a six-bedroom villa above Playa Hermosa, Costa Rica. How booking works, getting there, and answers to common questions.">
+<meta property="og:title" content="Plan Your Stay · Chateau Mar Vista">
+<meta property="og:description" content="Send an inquiry for Chateau Mar Vista, a six-bedroom villa above Playa Hermosa, Costa Rica. How booking works, getting there, and answers to common questions.">
+<meta property="og:image" content="img/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="top always" id="nav">
+  <a href="index.html" class="logo">Mar Vista<small>Chateau · Costa Rica</small></a>
+  <ul><li><a href="stay.html">The House</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="index.html#gather">Gather</a></li><li><a href="index.html#reviews">Guests</a></li><li><a href="plan.html" class="on">Plan</a></li></ul>
+  <div class="nav-right">
+    <a href="plan.html" class="btn">Reserve</a>
+    <button class="burger" id="burger" aria-label="Menu">Menu</button>
+  </div>
+</nav>
+<header class="plain-hero">
+  <span class="eyebrow rv">Plan Your Stay</span>
+  <h1 class="rv">It starts with <em>a conversation</em></h1>
+  <p class="lede center rv">Tell us your dates and who is coming. We will come back with availability, a rate for your group and ideas for the week.</p>
+</header>
+
+<section style="padding-top:0">
+  <div class="wrap plan-grid">
+    <aside class="plan-side">
+      <span class="eyebrow rv">Inquire</span>
+      <h2 class="display rv" style="margin-top:20px;font-size:clamp(36px,4vw,56px)">Your week <em>at Mar Vista</em></h2>
+      <p class="lede rv" style="margin-top:22px">Your note goes straight to the owners. Prefer to book instantly? The house is also on Airbnb.</p>
+      <a href="https://www.airbnb.com/rooms/48018673" target="_blank" rel="noopener" class="link rv" style="margin-top:28px">Reserve on Airbnb</a>
+      <div class="ph rv"><img src="img/cover.jpg" alt="The infinity pool and jacuzzi over the bay" loading="lazy"></div>
+    </aside>
+
+    <div>
+      <form class="inq light rv" id="inq" novalidate>
+        <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"><span class="err" id="err-name"></span></div>
+        <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"><span class="err" id="err-email"></span></div>
+        <div><label for="f-phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div><label for="f-guests">Guests</label>
+          <select id="f-guests" name="guests"><option>2 to 6</option><option>7 to 10</option><option selected>11 to 14</option></select></div>
+        <div><label for="f-in">Arrive</label><input id="f-in" name="arrive" type="date"><span class="err" id="err-arrive"></span></div>
+        <div><label for="f-out">Depart</label><input id="f-out" name="depart" type="date"><span class="err" id="err-depart"></span></div>
+        <div class="full"><label for="f-occ">Occasion</label>
+          <select id="f-occ" name="occasion"><option>Family vacation</option><option>Family reunion</option><option>Holiday week</option><option>Celebration</option><option>Retreat</option><option>Something else</option></select></div>
+        <div class="full"><label for="f-msg">Tell us about your group</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="f-company">Company</label><input id="f-company" name="company" tabindex="-1" autocomplete="off"></div>
+        <div class="actions"><button type="submit" class="btn btn-ink">Send Inquiry</button></div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+      <div class="done" id="done" role="status">
+        <span class="eyebrow">Thank you</span>
+        <h3 style="margin-top:18px">We have your note. <em>Talk soon.</em></h3>
+        <p>Your inquiry has gone to the owners, who will reply by email with availability and a rate for your group.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-sand">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow rv">How It Works</span>
+      <h2 class="display rv">From inquiry <em>to the jacuzzi</em></h2>
+    </div>
+    <div class="steps rv">
+      <div><i>i.</i><h4>Inquire</h4><p>Send your dates, group size and occasion using the form above.</p></div>
+      <div><i>ii.</i><h4>Hear back</h4><p>The owners reply with availability, a rate for your group and anything you asked about.</p></div>
+      <div><i>iii.</i><h4>Confirm</h4><p>Lock in your dates and we send everything you need for the trip.</p></div>
+      <div><i>iv.</i><h4>Hello call</h4><p>About a week out we call, go over arrival and add you to a WhatsApp group with our team.</p></div>
+      <div><i>v.</i><h4>Arrive</h4><p>Meet Rebeca at the bottom of the hill. She leads you up and hands over the keys.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow rv">Questions</span>
+      <h2 class="display rv">Good <em>to know</em></h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>How do we get there?</summary><p>Fly into Liberia International Airport (LIR), about 30 minutes from the house. Most groups rent a car or a van at the airport; vans that fit larger groups are available. Our concierge can also arrange an airport transfer or a private driver for the week.</p></details>
+      <details><summary>What are check-in and checkout times?</summary><p>Check-in is from 3 PM and checkout is at 10 AM. Arrivals after 6 PM carry a late check-in fee, so please share your flight details early. Ask about late checkout or bag storage if you fly out later.</p></details>
+      <details><summary>How many guests can stay?</summary><p>Up to 14 guests across six bedrooms and nine beds in the main house and casita.</p></details>
+      <details><summary>Is the house good for young children?</summary><p>Yes. Pack-and-plays and high chairs are in the house, and extras can be arranged through our property manager. Please keep in mind the infinity pool and hillside terraces when planning for little ones.</p></details>
+      <details><summary>What is included?</summary><p>Linens, towels and toiletries, beach chairs, beach towels and coolers, two washers and dryers, WiFi and a workspace, and free parking. Stays of a week or longer include one mid-stay cleaning; a refresh cleaning can be arranged on shorter stays.</p></details>
+      <details><summary>Can you arrange a private chef or groceries?</summary><p>Yes. Javier, our concierge, arranges private chefs, grocery stocking before you arrive, drivers, fishing, diving and excursions. He will share menus and pricing ahead of your stay.</p></details>
+      <details><summary>What should we know about water and power?</summary><p>Water is scarce in Guanacaste, especially in the dry season from December to May, and the house runs from a storage tank, so short showers help. The house has an ice maker but no drinking-water filter, so plan on bottled water. Short power outages can happen during storms and are usually over in minutes.</p></details>
+      <details><summary>Is the property secure?</summary><p>Mar Vista is a gated community with security guards around the clock. Exterior cameras cover the entrances only, never indoor spaces, and every bedroom has a lockbox for valuables.</p></details>
+      <details><summary>Is smoking allowed?</summary><p>Not inside the house at any time. Smoking is allowed outdoors, at least 15 feet from open doors, with butts disposed of safely.</p></details>
+      <details><summary>Can we book on Airbnb instead?</summary><p>Yes. The house is listed on Airbnb, where you can book instantly. An inquiry here is best for questions, longer stays or anything custom.</p></details>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="logo">Mar Vista<small>Chateau · Costa Rica</small></div>
+        <p class="tag">A villa above the Pacific, high on the hill over Playa Hermosa.</p>
+      </div>
+      <div><h5>The House</h5><ul><li><a href="stay.html">Rooms &amp; spaces</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="index.html#reviews">Guest reviews</a></li></ul></div>
+      <div><h5>Gather</h5><ul><li><a href="index.html#gather">Family reunions</a></li><li><a href="index.html#gather">Holiday weeks</a></li><li><a href="index.html#gather">Celebrations</a></li><li><a href="index.html#gather">Small retreats</a></li></ul></div>
+      <div><h5>Visit</h5><ul><li>Playa Hermosa, Guanacaste<br>Costa Rica</li><li>30 minutes from Liberia (LIR)</li><li><a href="plan.html">Plan your stay</a></li><li><a href="https://www.airbnb.com/rooms/48018673" target="_blank" rel="noopener">Airbnb</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2027 Chateau Mar Vista</span><span>Pura vida</span></div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
